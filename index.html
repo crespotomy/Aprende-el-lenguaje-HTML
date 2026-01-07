@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<head>
+    <title>Aprende el lenguaje HTML</title>
+    <link rel="stylesheet" href="estilos1.css">
+</head>
+<body>
+
+ <div id="login">
+    <h2>Bienvenido/a</h2>
+    <p>Ingresa tu nombre para continuar</p>
+
+    <input type="text" id="nombre">
+    <button type="button" onclick="ingresar()">Ingresar</button>
+
+    <p id="error"></p>
+</div>
+
+<div id="contenido" style="display:none;">
+    <h2 id="saludo"></h2>
+
+<header>
+    <h1>Creación de una página web para el aprendizaje del lenguaje HTML</h1>
+    <p>Plataforma educativa interactiva para estudiantes de primero de informática</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#introduccion">Introducción</a>
+    <a href="#modulos">Módulos</a>
+    <a href="#importancia">Recursos</a>
+    <a href="#juego1">Juego 1</a>
+    <a href="#juego2">Juego 2</a>
+</nav>
+
+<section id="inicio">
+    <h2>Inicio</h2>
+    <p>
+        En esta página web podrás reforzar lo aprendido en el video mediante actividades prácticas, ejemplos interactivos y juegos educativos relacionados con el lenguaje HTML.
+El contenido está organizado de forma clara para que puedas aprender paso a paso, practicar cada tema y mejorar tus habilidades en el desarrollo de páginas web desde cero.
+Esta plataforma está pensada especialmente para estudiantes de primero de informática, con el fin de apoyar el aprendizaje en el aula y promover el uso educativo de la tecnología.
+    </p>
+
+    <div style="position: relative; width: 90%; height: 0; padding-top: 56.3360%;
+ padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
+ border-radius: 8px; will-change: transform;">
+  <iframe loading="lazy" style="position: absolute; width: 90%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+    src="https://www.canva.com/design/DAG9B9l8gAA/-_wHEpZzAqShA1GWf4Fecg/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe>
+</div>
+<a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAG9B9l8gAA&#x2F;-_wHEpZzAqShA1GWf4Fecg&#x2F;view?utm_content=DAG9B9l8gAA&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener"></a>
+    <h2>Introducción</h2>
+    <p>
+        El lenguaje HTML es la base para la creación de páginas web. A través de él se define la estructura y
+        el contenido que se muestra en Internet.
+    </p>
+    <p>
+        En esta plataforma aprenderás los conceptos fundamentales de HTML de forma sencilla y práctica, fortaleciendo
+         tus conocimientos mediante ejemplos y actividades interactivas. Este aprendizaje te permitirá comprender cómo se construyen las páginas web y desarrollar habilidades básicas en el área de informática.
+    </p>
+
+    <div class="media">
+        <p><strong>Ejemplo y visualicaion de insertar imagen en mi pagina, con HTML</strong></p>
+        <img src="imagen111.jpeg" alt="codigo">
+        <img src="imagen222.jpeg" alt="visualicaion">
+        
+    </div>
+</section>
+
+<section id="modulos">
+    <h2>Módulos de Aprendizaje</h2>
+
+    <div class="modulo">
+        <h3>Módulo 1: ¿Qué es HTML?</h3>
+        <p>
+            HTML significa HyperText Markup Language (Lenguaje de Marcado de Hipertexto). Es el lenguaje básico que se utiliza para crear y estructurar
+             páginas web.
+        </p>
+
+        <p>
+            Con HTML se organizan los elementos que aparecen en una página, como textos, imágenes, enlaces, listas y botones, mediante el uso de 
+            etiquetas. Estas etiquetas indican al navegador cómo debe mostrarse cada contenido.
+        </p>
+
+        <p>
+            HTML no es un lenguaje de programación, sino un lenguaje de marcado, ya que se encarga de definir la estructura de una página web. 
+            Es el primer paso para aprender desarrollo web y la base para trabajar luego con otros lenguajes como CSS y JavaScript.
+        </p>
+
+        <p>
+            Aprender HTML permite comprender cómo funcionan los sitios web y desarrollar páginas simples de manera ordenada y correcta.
+        </p>
+
+        <pre>
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Pagina de prueba&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;Lenguaje Html&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+        </pre>
+    </div>
+
+    <div class="modulo">
+        <h3>Módulo 2: Etiquetas básicas</h3>
+        <ul>
+            <li>&lt;h1&gt; a &lt;h6&gt; → Títulos</li>
+            <li>&lt;p&gt; → Párrafos</li>
+            <li>&lt;img&gt; → Imágenes</li>
+            <li>&lt;a&gt; → Enlaces</li>
+        </ul>
+    </div>
+
+    <div class="modulo">
+        <h3>Módulo 3: Listas, tablas y formularios</h3>
+        <p>
+          En HTML existen diferentes elementos que permiten organizar y presentar la información de forma clara dentro de una página web. 
+          Entre ellos se encuentran las listas, las tablas y los formularios, que son muy utilizados en los sitios web.
+        </p>
+        <p>
+            Las listas permiten ordenar información de manera sencilla. Pueden ser ordenadas, cuando los elementos siguen un orden específico,
+             o no ordenadas, cuando solo se enumeran sin un orden determinado.
+        </p>
+        <p>
+            Las tablas se utilizan para mostrar datos de forma estructurada, organizándolos en filas y columnas. Son ideales para presentar 
+            información como horarios, registros o resultados.
+        </p>
+    <p>
+        Los formularios permiten la interacción entre el usuario y la página web. A través de ellos se pueden ingresar datos como nombres, 
+        correos electrónicos o mensajes, utilizando campos de texto, botones y otras opciones.
+    </p>
+    <p>
+        El uso correcto de listas, tablas y formularios ayuda a crear páginas web más organizadas, funcionales y fáciles de entender.
+    </p>
+
+    <img src="formulario.jpeg" alt="formulario de ejemplo">
+    <img src="formulario1213.jpeg" alt="formulario">
+    </div>
+</section>
+
+<section id="importancia">
+    <h2>importancia de HTML</h2>
+    <p>
+        HTML es el lenguaje fundamental para la creación de
+         páginas web. Permite estructurar la información, organizar textos, imágenes, enlaces y otros elementos que forman parte de un sitio web.
+    </p>
+    <p>
+        Aprender HTML es importante porque ayuda a comprender cómo funciona Internet y cómo se construyen las páginas que usamos a diario. Además,
+         es la base para aprender otros lenguajes como CSS y JavaScript, que permiten mejorar el diseño y la interactividad de los sitios web.
+    </p>
+    <p>
+        El conocimiento de HTML desarrolla habilidades básicas de programación y es esencial para los estudiantes de informática, ya que fortalece
+         la comprensión del desarrollo web y el uso correcto de la tecnología.
+    </p>
+
+    <ul>
+        <li>Videos educativos de HTML en YouTube</li>
+        <li>Ejercicios prácticos guiados</li>
+        <li>Ejemplos visuales de código</li>
+    </ul>
+
+
+    <div class="media">
+        <p><strong>A continuacion, juegos creador con el fin de apoyo y recurso, para aprender</strong></p>
+       <img src="Recursos.png" alt="recursos" width="300px" height="400px">
+    </div>
+</section>
+
+<section id="juego">
+    <h2>Juego 1: Sopa de letras</h2>
+
+   <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" 
+   allowfullscreen width="795" height="690" frameborder="0" 
+   src="https://es.educaplay.com/juego/27298832-busca_palabras_html_para_principiantes.html"></iframe>
+
+</section>
+
+<section id="juego"> 
+    <h2>Ruleta de palbras: APRENDE HTML CON EL ABECEDARIO</h2>
+<iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" 
+allowfullscreen width="795" height="690" frameborder="0" 
+src="https://es.educaplay.com/juego/27298871-alphabet_html_aprende_desde_la_a_a_la_z.html"></iframe>
+
+</section>
+</div>
+
+<script src="script1.js"></script>
+</body>
+</html>
